@@ -26,6 +26,6 @@
 
 ## 3. Проверка
 
-![1 скрин](screens/tests1.png)
+![1 скрин](screens/01-tests.png)
 
-![2 скрин](screens/tests2.png)
+![2 скрин](screens/02-tests.png)
