@@ -20,10 +20,9 @@ def blob_hash(data: bytes) -> str:
 
     >>> blob_hash(b"test content\\n")
     'd670460b4b4aece5915caf5c68d12f560a9fe3e4'
-
-    Подсказка: hashlib.sha1(байты).hexdigest().
     """
-    raise NotImplementedError
+    header = b"blob " + str(len(data)).encode() + b"\0"
+    return hashlib.sha1(header + data).hexdigest()
 
 
 if __name__ == "__main__":
